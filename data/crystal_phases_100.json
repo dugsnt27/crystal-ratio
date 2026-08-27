@@ -1,0 +1,713 @@
+{
+  "metadata": {
+    "title": "Steel-related crystal phase reference list",
+    "language": "ko",
+    "count": 100,
+    "notes": [
+      "고용체/비화학량론/수화물 표기는 실무 참조용 대표식이며 실제 시료 조성과 차이가 날 수 있음",
+      "동일 광물명이 서로 다른 대표값으로 중복될 수 있으며, 원자료 보존을 우선함"
+    ]
+  },
+  "phases": [
+    {
+      "id": 1,
+      "name": "Hematite (적철석)",
+      "formula": "Fe2O3",
+      "molar_mass_g_mol": 159.69,
+      "context": "철광석의 대표적 Fe 산화물; 산화 분위기에서 안정"
+    },
+    {
+      "id": 2,
+      "name": "Magnetite (자철석)",
+      "formula": "Fe3O4",
+      "molar_mass_g_mol": 231.53,
+      "context": "철광석 및 소결광/환원산물에 흔함; Fe2+/Fe3+ 혼합 산화물"
+    },
+    {
+      "id": 3,
+      "name": "Maghemite (마그헤마이트)",
+      "formula": "γ-Fe2O3",
+      "molar_mass_g_mol": 159.69,
+      "context": "자철석과 유사한 자성 산화물; 산화·열처리 과정에서 형성"
+    },
+    {
+      "id": 4,
+      "name": "Wüstite (뷔스타이트)",
+      "formula": "FeO",
+      "molar_mass_g_mol": 71.84,
+      "context": "고온 환원·소결 공정에서 형성; 냉각 조건에 따라 존재"
+    },
+    {
+      "id": 5,
+      "name": "Goethite (침철석)",
+      "formula": "FeO(OH)",
+      "molar_mass_g_mol": 88.85,
+      "context": "수산화철 광물; 풍화된 철광석에 흔함"
+    },
+    {
+      "id": 6,
+      "name": "Lepidocrocite (레피도크로사이트)",
+      "formula": "γ-FeO(OH)",
+      "molar_mass_g_mol": 88.85,
+      "context": "침철석과 동질이상; 습식 부식·풍화 환경"
+    },
+    {
+      "id": 7,
+      "name": "Akaganeite (아카가네이트)",
+      "formula": "β-FeO(OH)·Cl",
+      "molar_mass_g_mol": 161.3,
+      "context": "염화물 환경의 부식 생성물"
+    },
+    {
+      "id": 8,
+      "name": "Ferrihydrite (페리하이드라이트)",
+      "formula": "Fe5HO8·4H2O*",
+      "molar_mass_g_mol": 177.11,
+      "context": "비정질/저결정성 수산화철; 슬러지에 흔함"
+    },
+    {
+      "id": 9,
+      "name": "Siderite (능철석)",
+      "formula": "FeCO3",
+      "molar_mass_g_mol": 115.85,
+      "context": "탄산철 광물; 환원성·탄산염 환경"
+    },
+    {
+      "id": 10,
+      "name": "Pyrite (황철석)",
+      "formula": "FeS2",
+      "molar_mass_g_mol": 119.98,
+      "context": "황화철 광물; 황 함유 광석에서 흔함"
+    },
+    {
+      "id": 11,
+      "name": "Pyrrhotite (자류철석)",
+      "formula": "Fe1-xS",
+      "molar_mass_g_mol": 87.91,
+      "context": "니켈광석·황화광에서 흔한 비화학량론 황화철"
+    },
+    {
+      "id": 12,
+      "name": "Troilite (트로일라이트)",
+      "formula": "FeS",
+      "molar_mass_g_mol": 87.91,
+      "context": "FeS의 대표적 결정상; 환원성 환경"
+    },
+    {
+      "id": 13,
+      "name": "Mackinawite",
+      "formula": "FeS",
+      "molar_mass_g_mol": 87.91,
+      "context": "저결정성 FeS; 수계 환원환경에서 초기 황화물"
+    },
+    {
+      "id": 14,
+      "name": "Marcasite (백철석)",
+      "formula": "FeS2",
+      "molar_mass_g_mol": 119.98,
+      "context": "황철석의 동질이상; 저온·산성 조건에서 형성 가능"
+    },
+    {
+      "id": 15,
+      "name": "Fayalite (철감람석)",
+      "formula": "Fe2SiO4",
+      "molar_mass_g_mol": 203.99,
+      "context": "철 함유 규산염; 철광석 소결 및 슬래그 관련 상"
+    },
+    {
+      "id": 16,
+      "name": "Ferrosilite",
+      "formula": "FeSiO3",
+      "molar_mass_g_mol": 116.86,
+      "context": "Fe-Mg 규산염 계열; 고온 부산물에서 가능"
+    },
+    {
+      "id": 17,
+      "name": "Andradite (회철석)",
+      "formula": "Ca3Fe2(SiO4)3",
+      "molar_mass_g_mol": 508.13,
+      "context": "Ca-Fe 규산염; 슬래그 및 스카른 계열"
+    },
+    {
+      "id": 18,
+      "name": "Aegirine",
+      "formula": "NaFeSi2O6",
+      "molar_mass_g_mol": 294.01,
+      "context": "Na-Fe 휘석; 규산염 원료/슬래그에서 가능"
+    },
+    {
+      "id": 19,
+      "name": "Acmite",
+      "formula": "NaFe3+Si2O6",
+      "molar_mass_g_mol": 294.01,
+      "context": "Aegirine과 같은 조성 계열; Na-Fe 규산염"
+    },
+    {
+      "id": 20,
+      "name": "Olivine (감람석)",
+      "formula": "(Mg,Fe)2SiO4",
+      "molar_mass_g_mol": 203.08,
+      "context": "니켈광석·마그네시아계 원료·슬래그에서 중요"
+    },
+    {
+      "id": 21,
+      "name": "Forsterite (포스테라이트)",
+      "formula": "Mg2SiO4",
+      "molar_mass_g_mol": 140.69,
+      "context": "Mg 규산염; 내화물 및 슬래그에 흔함"
+    },
+    {
+      "id": 22,
+      "name": "Tephroite",
+      "formula": "Mn2SiO4",
+      "molar_mass_g_mol": 140.69,
+      "context": "Mn 규산염; Mn 함유 광석/슬래그"
+    },
+    {
+      "id": 23,
+      "name": "Monticellite",
+      "formula": "CaMgSiO4",
+      "molar_mass_g_mol": 199.91,
+      "context": "Ca-Mg 규산염; 석회계 슬래그에서 가능"
+    },
+    {
+      "id": 24,
+      "name": "Merwinite",
+      "formula": "Ca3Mg(SiO4)2",
+      "molar_mass_g_mol": 212.27,
+      "context": "Ca-Mg 규산염; 고염기도 슬래그에서 중요"
+    },
+    {
+      "id": 25,
+      "name": "Larnite (라나이트)",
+      "formula": "β-Ca2SiO4",
+      "molar_mass_g_mol": 172.24,
+      "context": "시멘트·고염기도 슬래그에서 흔한 C2S"
+    },
+    {
+      "id": 26,
+      "name": "Belite (벨라이트)",
+      "formula": "Ca2SiO4",
+      "molar_mass_g_mol": 172.24,
+      "context": "Ca2SiO4의 통칭; 슬래그/시멘트계 재료"
+    },
+    {
+      "id": 27,
+      "name": "Rankinite",
+      "formula": "Ca3Si2O7",
+      "molar_mass_g_mol": 300.4,
+      "context": "Ca-Si 계열; 슬래그 냉각 시 생성 가능"
+    },
+    {
+      "id": 28,
+      "name": "Wollastonite (규회석)",
+      "formula": "CaSiO3",
+      "molar_mass_g_mol": 116.16,
+      "context": "Ca-Si 규산염; 슬래그 및 석회질 원료"
+    },
+    {
+      "id": 29,
+      "name": "Pseudowollastonite",
+      "formula": "CaSiO3",
+      "molar_mass_g_mol": 116.16,
+      "context": "Wollastonite 고온 동질이상"
+    },
+    {
+      "id": 30,
+      "name": "Akermanite",
+      "formula": "Ca2MgSi2O7",
+      "molar_mass_g_mol": 274.8,
+      "context": "Ca-Mg 규산염; 슬래그에서 흔함"
+    },
+    {
+      "id": 31,
+      "name": "Gehlenite",
+      "formula": "Ca2Al2SiO7",
+      "molar_mass_g_mol": 278.11,
+      "context": "Ca-Al-Si 규산염; 슬래그/시멘트계 상"
+    },
+    {
+      "id": 32,
+      "name": "Melilite (멜릴라이트)",
+      "formula": "Ca2(Mg,Al)(Si,Al)2O7",
+      "molar_mass_g_mol": 277.11,
+      "context": "Ca-Mg-Al-Si 고용체; 고로슬래그 대표적 상"
+    },
+    {
+      "id": 33,
+      "name": "Åkermanite-rich melilite",
+      "formula": "Ca2MgSi2O7–Ca2Al2SiO7",
+      "molar_mass_g_mol": 277.11,
+      "context": "고로슬래그에서 흔한 멜릴라이트 계열"
+    },
+    {
+      "id": 34,
+      "name": "Diopside (투휘석)",
+      "formula": "CaMgSi2O6",
+      "molar_mass_g_mol": 216.55,
+      "context": "Ca-Mg 휘석; 슬래그·광석에 가능"
+    },
+    {
+      "id": 35,
+      "name": "Hedenbergite",
+      "formula": "CaFeSi2O6",
+      "molar_mass_g_mol": 248.0,
+      "context": "Ca-Fe 휘석; 철계 슬래그에서 중요"
+    },
+    {
+      "id": 36,
+      "name": "Augite",
+      "formula": "(Ca,Na)(Mg,Fe,Al,Ti)(Si,Al)2O6",
+      "molar_mass_g_mol": 263.9,
+      "context": "복합 휘석 고용체; 슬래그에서 흔함"
+    },
+    {
+      "id": 37,
+      "name": "Enstatite",
+      "formula": "MgSiO3",
+      "molar_mass_g_mol": 100.39,
+      "context": "Mg 규산염; 니켈광석 및 Mg계 재료"
+    },
+    {
+      "id": 38,
+      "name": "Protoenstatite",
+      "formula": "MgSiO3",
+      "molar_mass_g_mol": 100.39,
+      "context": "고온형 MgSiO3; 열처리 부산물에서 가능"
+    },
+    {
+      "id": 39,
+      "name": "Brucite",
+      "formula": "Mg(OH)2",
+      "molar_mass_g_mol": 58.32,
+      "context": "Mg 수산화물; Mg 원료 및 수화 과정"
+    },
+    {
+      "id": 40,
+      "name": "Periclase (페리클레이스)",
+      "formula": "MgO",
+      "molar_mass_g_mol": 40.3,
+      "context": "마그네시아 내화물·슬래그의 대표 상"
+    },
+    {
+      "id": 41,
+      "name": "Lime (유리석회)",
+      "formula": "CaO",
+      "molar_mass_g_mol": 56.08,
+      "context": "생석회 및 미반응 free-CaO; 팽창성에 영향"
+    },
+    {
+      "id": 42,
+      "name": "Portlandite",
+      "formula": "Ca(OH)2",
+      "molar_mass_g_mol": 74.09,
+      "context": "소석회/수화된 CaO의 대표상"
+    },
+    {
+      "id": 43,
+      "name": "Calcite (방해석)",
+      "formula": "CaCO3",
+      "molar_mass_g_mol": 100.09,
+      "context": "석회석의 대표 결정상"
+    },
+    {
+      "id": 44,
+      "name": "Aragonite (아라고나이트)",
+      "formula": "CaCO3",
+      "molar_mass_g_mol": 100.09,
+      "context": "CaCO3 동질이상; 침전·열처리 전후에 가능"
+    },
+    {
+      "id": 45,
+      "name": "Vaterite",
+      "formula": "CaCO3",
+      "molar_mass_g_mol": 100.09,
+      "context": "CaCO3의 준안정상; 침전물에서 가능"
+    },
+    {
+      "id": 46,
+      "name": "Dolomite (백운석)",
+      "formula": "CaMg(CO3)2",
+      "molar_mass_g_mol": 184.4,
+      "context": "석회석계 원료의 대표 Mg-Ca 탄산염"
+    },
+    {
+      "id": 47,
+      "name": "Magnesite (마그네사이트)",
+      "formula": "MgCO3",
+      "molar_mass_g_mol": 84.31,
+      "context": "Mg 탄산염; 마그네시아 원료"
+    },
+    {
+      "id": 48,
+      "name": "Siderite (능철석)",
+      "formula": "FeCO3",
+      "molar_mass_g_mol": 114.32,
+      "context": "Fe 탄산염; 환원성 광석/퇴적물"
+    },
+    {
+      "id": 49,
+      "name": "Rhodochrosite",
+      "formula": "MnCO3",
+      "molar_mass_g_mol": 114.32,
+      "context": "Mn 탄산염; Mn 광석에서 가능"
+    },
+    {
+      "id": 50,
+      "name": "Quartz (석영)",
+      "formula": "SiO2",
+      "molar_mass_g_mol": 60.08,
+      "context": "가장 흔한 규산염 원료 광물; 원료/더스트에 빈번"
+    },
+    {
+      "id": 51,
+      "name": "Cristobalite",
+      "formula": "SiO2",
+      "molar_mass_g_mol": 60.08,
+      "context": "SiO2 고온 동질이상; 열처리·내화물에서 가능"
+    },
+    {
+      "id": 52,
+      "name": "Tridymite",
+      "formula": "SiO2",
+      "molar_mass_g_mol": 60.08,
+      "context": "SiO2 고온 동질이상; 고온 공정/내화물에서 가능"
+    },
+    {
+      "id": 53,
+      "name": "Coesite",
+      "formula": "SiO2",
+      "molar_mass_g_mol": 60.08,
+      "context": "고압 SiO2 상; 일반 제철 시료에서는 드묾"
+    },
+    {
+      "id": 54,
+      "name": "Corundum (강옥)",
+      "formula": "Al2O3",
+      "molar_mass_g_mol": 101.96,
+      "context": "Al 산화물; 알루미나계 내화물 및 고온 부산물"
+    },
+    {
+      "id": 55,
+      "name": "Gibbsite",
+      "formula": "Al(OH)3",
+      "molar_mass_g_mol": 78.0,
+      "context": "수산화알루미늄; 보크사이트/수산화물 원료"
+    },
+    {
+      "id": 56,
+      "name": "Diaspore",
+      "formula": "AlO(OH)",
+      "molar_mass_g_mol": 78.0,
+      "context": "AlOOH 광물; 보크사이트계 원료"
+    },
+    {
+      "id": 57,
+      "name": "Boehmite",
+      "formula": "AlO(OH)",
+      "molar_mass_g_mol": 78.0,
+      "context": "AlOOH 광물; 열처리 전후 보크사이트에 가능"
+    },
+    {
+      "id": 58,
+      "name": "Spinel (스피넬)",
+      "formula": "MgAl2O4",
+      "molar_mass_g_mol": 142.27,
+      "context": "Mg-Al 산화물; 내화물·슬래그에서 중요"
+    },
+    {
+      "id": 59,
+      "name": "Hercynite",
+      "formula": "FeAl2O4",
+      "molar_mass_g_mol": 213.57,
+      "context": "Fe-Al 스피넬; 철강 슬래그/내화물 계열"
+    },
+    {
+      "id": 60,
+      "name": "Magnetoplumbite",
+      "formula": "PbFe12O19",
+      "molar_mass_g_mol": 239.31,
+      "context": "특수 Pb-Fe 산화물; 일반 제철 부산물에서는 드묾"
+    },
+    {
+      "id": 61,
+      "name": "Ilmenite (티탄철석)",
+      "formula": "FeTiO3",
+      "molar_mass_g_mol": 151.71,
+      "context": "Ti-Fe 산화물; Ti 함유 광석/슬래그"
+    },
+    {
+      "id": 62,
+      "name": "Rutile (금홍석)",
+      "formula": "TiO2",
+      "molar_mass_g_mol": 79.87,
+      "context": "TiO2 안정상; Ti 함유 원료 및 슬래그"
+    },
+    {
+      "id": 63,
+      "name": "Anatase",
+      "formula": "TiO2",
+      "molar_mass_g_mol": 79.87,
+      "context": "TiO2 준안정상; 미세분말/저온 형성물에서 가능"
+    },
+    {
+      "id": 64,
+      "name": "Brookite",
+      "formula": "TiO2",
+      "molar_mass_g_mol": 79.87,
+      "context": "TiO2 동질이상; 비교적 드묾"
+    },
+    {
+      "id": 65,
+      "name": "Perovskite",
+      "formula": "CaTiO3",
+      "molar_mass_g_mol": 135.98,
+      "context": "Ca-Ti 산화물; Ti 함유 슬래그에서 가능"
+    },
+    {
+      "id": 66,
+      "name": "Geikielite",
+      "formula": "MgTiO3",
+      "molar_mass_g_mol": 120.18,
+      "context": "Mg-Ti 산화물; Ti 함유 Mg계 원료"
+    },
+    {
+      "id": 67,
+      "name": "Chromite (크롬철석)",
+      "formula": "FeCr2O4",
+      "molar_mass_g_mol": 159.69,
+      "context": "Cr-Fe 스피넬; 스테인리스 관련 원료/슬래그에서 중요"
+    },
+    {
+      "id": 68,
+      "name": "Magnesiochromite",
+      "formula": "MgCr2O4",
+      "molar_mass_g_mol": 168.69,
+      "context": "Mg-Cr 스피넬; Cr 내화물 및 슬래그"
+    },
+    {
+      "id": 69,
+      "name": "Trevorite",
+      "formula": "NiFe2O4",
+      "molar_mass_g_mol": 234.38,
+      "context": "Ni-Fe 스피넬; 니켈계 원료/열처리 산물"
+    },
+    {
+      "id": 70,
+      "name": "Nikelite",
+      "formula": "NiAs",
+      "molar_mass_g_mol": 218.74,
+      "context": "Ni-비소 광물; 특수 광석에서 가능"
+    },
+    {
+      "id": 71,
+      "name": "Pentlandite (펜틀란다이트)",
+      "formula": "(Fe,Ni)9S8",
+      "molar_mass_g_mol": 167.62,
+      "context": "니켈 황화광의 핵심 광물"
+    },
+    {
+      "id": 72,
+      "name": "Millerite",
+      "formula": "NiS",
+      "molar_mass_g_mol": 58.76,
+      "context": "대표적 Ni 황화물; 니켈광석에서 가능"
+    },
+    {
+      "id": 73,
+      "name": "Heazlewoodite",
+      "formula": "Ni3S2",
+      "molar_mass_g_mol": 240.63,
+      "context": "Ni 황화물; 환원·열처리된 Ni계 원료에서 가능"
+    },
+    {
+      "id": 74,
+      "name": "Violarite",
+      "formula": "FeNi2S4",
+      "molar_mass_g_mol": 177.68,
+      "context": "Ni-Fe 황화물; 황화니켈 광석의 변질상"
+    },
+    {
+      "id": 75,
+      "name": "Garnierite*",
+      "formula": "(Ni,Mg)3Si2O5(OH)4*",
+      "molar_mass_g_mol": 414.67,
+      "context": "니켈 라테라이트의 혼합/층상 광물명; 단일 결정상으로 취급 주의"
+    },
+    {
+      "id": 76,
+      "name": "Lizardite",
+      "formula": "Mg3Si2O5(OH)4",
+      "molar_mass_g_mol": 277.11,
+      "context": "사문석 광물; 니켈 라테라이트 광석에 흔함"
+    },
+    {
+      "id": 77,
+      "name": "Antigorite",
+      "formula": "Mg3Si2O5(OH)4",
+      "molar_mass_g_mol": 277.11,
+      "context": "사문석 동질이상; 니켈 라테라이트에 가능"
+    },
+    {
+      "id": 78,
+      "name": "Chrysotile",
+      "formula": "Mg3Si2O5(OH)4",
+      "molar_mass_g_mol": 277.11,
+      "context": "사문석 동질이상; 섬유상 Mg 규산염"
+    },
+    {
+      "id": 79,
+      "name": "Sepiolite",
+      "formula": "Mg4Si6O15(OH)2·6H2O",
+      "molar_mass_g_mol": 496.58,
+      "context": "Mg 규산염; 점토/광물성 부산물에서 가능"
+    },
+    {
+      "id": 80,
+      "name": "Talc",
+      "formula": "Mg3Si4O10(OH)2",
+      "molar_mass_g_mol": 379.27,
+      "context": "Mg 규산염 층상광물; 니켈광석 및 내화물 원료"
+    },
+    {
+      "id": 81,
+      "name": "Kaolinite",
+      "formula": "Al2Si2O5(OH)4",
+      "molar_mass_g_mol": 258.16,
+      "context": "대표적 점토광물; 원료 및 슬러지에 가능"
+    },
+    {
+      "id": 82,
+      "name": "Illite",
+      "formula": "KAl2(AlSi3O10)(OH)2",
+      "molar_mass_g_mol": 398.03,
+      "context": "K-Al 점토광물; 광석/토사 성분"
+    },
+    {
+      "id": 83,
+      "name": "Montmorillonite",
+      "formula": "(Na,Ca)0.33(Al,Mg)2Si4O10(OH)2·nH2O",
+      "molar_mass_g_mol": 360.31,
+      "context": "팽윤성 점토; 광석/슬러지에 가능"
+    },
+    {
+      "id": 84,
+      "name": "Chlorite",
+      "formula": "(Mg,Fe)5Al(Si3Al)O10(OH)8",
+      "molar_mass_g_mol": 319.93,
+      "context": "Mg-Fe-Al 층상 규산염; 광석/슬러지에서 가능"
+    },
+    {
+      "id": 85,
+      "name": "Muscovite",
+      "formula": "KAl2(AlSi3O10)(OH)2",
+      "molar_mass_g_mol": 324.29,
+      "context": "백운모; 광석의 점토/운모 성분"
+    },
+    {
+      "id": 86,
+      "name": "Biotite",
+      "formula": "K(Mg,Fe)3AlSi3O10(OH)2",
+      "molar_mass_g_mol": 262.22,
+      "context": "흑운모; Fe-Mg 운모, 광석에 가능"
+    },
+    {
+      "id": 87,
+      "name": "Albite",
+      "formula": "NaAlSi3O8",
+      "molar_mass_g_mol": 278.21,
+      "context": "Na 장석; 원료 광물 및 규산염계 부산물"
+    },
+    {
+      "id": 88,
+      "name": "Anorthite",
+      "formula": "CaAl2Si2O8",
+      "molar_mass_g_mol": 219.22,
+      "context": "Ca 장석; 석회질·규산염 원료"
+    },
+    {
+      "id": 89,
+      "name": "Orthoclase",
+      "formula": "KAlSi3O8",
+      "molar_mass_g_mol": 278.21,
+      "context": "K 장석; 원료 광물"
+    },
+    {
+      "id": 90,
+      "name": "Microcline",
+      "formula": "KAlSi3O8",
+      "molar_mass_g_mol": 278.21,
+      "context": "K 장석의 저온 동질이상"
+    },
+    {
+      "id": 91,
+      "name": "Plagioclase",
+      "formula": "(Na,Ca)(Si,Al)4O8",
+      "molar_mass_g_mol": 262.22,
+      "context": "Na-Ca 장석 고용체; 광석/암석 원료"
+    },
+    {
+      "id": 92,
+      "name": "Sodium sulfate / Thenardite",
+      "formula": "Na2SO4",
+      "molar_mass_g_mol": 142.04,
+      "context": "고온 공정에서 생성 가능한 황산염; 알칼리 순환과 관련"
+    },
+    {
+      "id": 93,
+      "name": "Mirabilite",
+      "formula": "Na2SO4·10H2O",
+      "molar_mass_g_mol": 322.2,
+      "context": "수화 황산나트륨; 수분 많은 슬러지/저온 환경"
+    },
+    {
+      "id": 94,
+      "name": "Anhydrite",
+      "formula": "CaSO4",
+      "molar_mass_g_mol": 136.14,
+      "context": "무수 황산칼슘; 석고 열처리 및 황산염계 슬래그에서 가능"
+    },
+    {
+      "id": 95,
+      "name": "Gypsum",
+      "formula": "CaSO4·2H2O",
+      "molar_mass_g_mol": 172.17,
+      "context": "석고; 수분/황산염 환경에서 흔함"
+    },
+    {
+      "id": 96,
+      "name": "Bassanite",
+      "formula": "CaSO4·0.5H2O",
+      "molar_mass_g_mol": 145.15,
+      "context": "반수석고; 건조·열처리 과정에서 형성"
+    },
+    {
+      "id": 97,
+      "name": "Barite",
+      "formula": "BaSO4",
+      "molar_mass_g_mol": 233.39,
+      "context": "Ba 황산염; 미량 원소가 많은 광석/슬러지에서 가능"
+    },
+    {
+      "id": 98,
+      "name": "Sodium chloride / Halite",
+      "formula": "NaCl",
+      "molar_mass_g_mol": 58.44,
+      "context": "염소계 원료·비산물·집진더스트에서 가능"
+    },
+    {
+      "id": 99,
+      "name": "Potassium chloride / Sylvite",
+      "formula": "KCl",
+      "molar_mass_g_mol": 74.55,
+      "context": "알칼리/염소 순환과 관련; 더스트에서 가능"
+    },
+    {
+      "id": 100,
+      "name": "Zincite (진사이트)",
+      "formula": "ZnO",
+      "molar_mass_g_mol": 81.04,
+      "context": "Zn 함유 더스트에서 중요한 Zn 산화물; 제강 더스트의 주요 후보"
+    }
+  ]
+}
